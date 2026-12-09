@@ -10,7 +10,10 @@
   <body style="--page-bg: url(&quot;img/BG-masks.png&quot;)">
     <header class="header">
       <h1><img src="img/Logo.svg" alt="Gable Logo" /> Behind the Gable Arts</h1>
-      <button id="theme-toggle">🌙</button>
+      <div class="toggle-container">
+        <button id="theme-toggle">🌙</button>
+        <button id="language-toggle">DA</button>
+      </div>
     </header>
     <main>
       <div id="body-container">
@@ -26,20 +29,43 @@
                 class="map"
               />
             </a>
+
             <p>
-              <i>Address: Nyhavnsgade 96, 9000 <br />Aalborg, Denmark.</i>
+              <i
+                data-en="Address: Nyhavnsgade 96, 9000 <br />Aalborg, Denmark."
+                data-da="Adresse: Nyhavnsgade 96, 9000 <br />Aalborg, Danmark."
+              >
+                Address: Nyhavnsgade 96, 9000 <br />Aalborg, Denmark.
+              </i>
             </p>
           </div>
 
-          <h3>Artist: <i>Adnate</i></h3>
-          <h3>Artistic method:</h3>
-          <p>
+          <h3>
+            <span data-en="Artist:" data-da="Kunstner:">Artist:</span>
+            <i>Adnate</i>
+          </h3>
+
+          <h3 data-en="Artistic method:" data-da="Kunstnerisk metode:">
+            Artistic method:
+          </h3>
+
+          <p
+            data-en="Hyperrealistic mural painting. ADNATE is known for exceptionally detailed, realistic portraits painted on large building façades."
+            data-da="Hyperrealistisk vægmaleri. ADNATE er kendt for sine usædvanligt detaljerede og realistiske portrætter, der males på store bygningsfacader."
+          >
             Hyperrealistic mural painting. ADNATE is known for exceptionally
             detailed, realistic portraits painted on large building façades.
           </p>
+
           <div id="story">
-            <h3>Meaning and story</h3>
-            <p>
+            <h3 data-en="Meaning and story" data-da="Betydning og historie">
+              Meaning and story
+            </h3>
+
+            <p
+              data-en="Many Masks of Different Faces explores one of the most universal themes in human life: identity. <br /><br />The mural features a female figure and a mask, creating a visual conversation about the different identities people carry throughout their lives.<br /><br />The artist raises an interesting question: <br /><i>Is she hiding behind the mask, or is the mask revealing who she really is?</i><br />Rather than providing a definite answer, ADNATE leaves the interpretation to the viewer.<br /><br />The concept comes partly from the artist's travels around the world, where he has encountered Indigenous peoples and different communities. Through these experiences, he has discovered that every culture has its own understanding of identity, traditions and storytelling. The artwork also draws inspiration from Danish traditions. The masks can be interpreted as symbols of the different roles people adopt depending on their surroundings, relationships and experiences. Sometimes we show one side of ourselves to the world while keeping another side private. The mural encourages viewers to reflect on their own identities and the stories that make them who they are."
+              data-da="Many Masks of Different Faces udforsker et af de mest universelle temaer i menneskelivet: identitet. <br /><br />Vægmaleriet forestiller en kvindeskikkelse og en maske, som tilsammen skaber en visuel dialog om de forskellige identiteter, mennesker bærer med sig gennem livet.<br /><br />Kunstneren stiller et interessant spørgsmål: <br /><i>Skjuler hun sig bag masken, eller afslører masken, hvem hun i virkeligheden er?</i><br />I stedet for at give et entydigt svar overlader ADNATE fortolkningen til beskueren.<br /><br />Konceptet stammer delvist fra kunstnerens rejser rundt i verden, hvor han har mødt oprindelige folk og forskellige samfund. Gennem disse oplevelser har han opdaget, at hver kultur har sin egen forståelse af identitet, traditioner og historiefortælling. Kunstværket er også inspireret af danske traditioner. Maskerne kan fortolkes som symboler på de forskellige roller, mennesker indtager afhængigt af deres omgivelser, relationer og oplevelser. Nogle gange viser vi én side af os selv til verden, mens vi holder en anden side privat. Vægmaleriet opfordrer beskueren til at reflektere over sin egen identitet og de historier, der gør os til dem, vi er."
+            >
               Many Masks of Different Faces explores one of the most universal
               themes in human life: identity. <br />
               <br />
@@ -70,20 +96,39 @@
               the stories that make them who they are.
             </p>
           </div>
+
           <p id="curator">
             <i
-              >Curator / organising project: KIRK Gallery, through Out in the
-              Open. The project is associated with gallerist and curator Lene
-              Kirk.</i
+              data-en="Curator / organising project: KIRK Gallery, through Out in the Open. The project is associated with gallerist and curator Lene Kirk."
+              data-da="Kurator / organiserende projekt: KIRK Gallery gennem Out in the Open. Projektet er forbundet med galleristen og kuratoren Lene Kirk."
             >
+              Curator / organising project: KIRK Gallery, through Out in the
+              Open. The project is associated with gallerist and curator Lene
+              Kirk.
+            </i>
           </p>
         </section>
       </div>
 
       <div id="btn-container">
-        <a href="subpage-masks.html" class="btn-style">Previous</a>
-        <a href="index.html" class="btn-style">Home</a>
-        <a href="subpage-carnival.html" class="btn-style">Next</a>
+        <a
+          href="subpage-carnival.html"
+          class="btn-style"
+          data-en="Previous"
+          data-da="Forrige"
+          >Previous</a
+        >
+        <a href="index.html" class="btn-style" data-en="Home" data-da="Hjem"
+          >Home</a
+        >
+
+        <a
+          href="subpage-hygge.html"
+          class="btn-style"
+          data-en="Next"
+          data-da="Næste"
+          >Next</a
+        >
       </div>
     </main>
 

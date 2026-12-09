@@ -1,93 +1,106 @@
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Behind Gable Arts</title>
-		<link rel="stylesheet" href="globalstyle.css" />
-		<link rel="stylesheet" href="mainstyle.css" />
-	</head>
-	<body>
-		<header class="header">
-			<h1><img src="img/Logo.svg" alt="Gable Logo" /> Behind the Gable Arts</h1>
-			<button id="theme-toggle">🌙</button>
-		</header>
-		<main>
-			<section id="intro-container" class="stats">
-				<div class="stat-item intro">
-					<h2>Aalborg</h2>
-					<p><i>An open Art Gallery with:</i></p>
-				</div>
-				<div class="stat-item stat-one">
-					<h3>100</h3>
-					<hr />
-					<p>Street Art pieces</p>
-				</div>
-				<div class="stat-item stat-two">
-					<h3>80</h3>
-					<hr />
-					<p>
-						Large Murals <br />
-						<i>created since 2014</i>
-					</p>
-				</div>
-			</section>
-			<div id="Main-Arts">
-				<!--picutre for desktop and mobile version-->
-				<a href="subpage-carnival.html"
-					><picture id="carnival">
-						<!-- Mobile image -->
-						<source media="(max-width: 899px)" srcset="mobile/carnival.png" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Behind Gable Arts</title>
+    <link rel="stylesheet" href="globalstyle.css" />
+    <link rel="stylesheet" href="mainstyle.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1><img src="img/Logo.svg" alt="Gable Logo" /> Behind the Gable Arts</h1>
+      <div class="toggle-container">
+        <button id="theme-toggle">🌙</button>
+        <button id="language-toggle">DA</button>
+      </div>
+    </header>
+    <main>
+      <section id="intro-container" class="stats">
+        <div class="stat-item intro">
+          <h2>Aalborg</h2>
+          <p>
+            <i
+              data-en="An open Art Gallery with:"
+              data-da="Et åbent kunstgalleri med:"
+              >An open Art Gallery with:</i
+            >
+          </p>
+        </div>
+        <div class="stat-item stat-one">
+          <h3>100</h3>
+          <hr />
+          <p data-en="Street Art pieces" data-da="Street art-værker">
+            Street Art pieces
+          </p>
+        </div>
+        <div class="stat-item stat-two">
+          <h3>80</h3>
+          <hr />
+          <p data-en="Large Murals" data-da="Store vægmalerier">
+            Large Murals <br />
+            <i data-en="created since 2014" data-da="skabt siden 2014"
+              >created since 2014</i
+            >
+          </p>
+        </div>
+      </section>
+      <div id="Main-Arts">
+        <!--picutre for desktop and mobile version-->
+        <a href="subpage-carnival.html"
+          ><picture id="carnival">
+            <!-- Mobile image -->
+            <source media="(max-width: 899px)" srcset="mobile/carnival.png" />
 
-						<!-- Desktop image -->
-						<img src="desktop/Main-carnival.png" alt="carnival" /> </picture
-				></a>
+            <!-- Desktop image -->
+            <img src="desktop/Main-carnival.png" alt="carnival" /> </picture
+        ></a>
 
-				<a href="subpage-masks.html">
-					<picture id="masks">
-						<!-- Mobile image -->
-						<source media="(max-width: 899px)" srcset="mobile/masks-pic.png" />
+        <a href="subpage-masks.html">
+          <picture id="masks">
+            <!-- Mobile image -->
+            <source media="(max-width: 899px)" srcset="mobile/masks-pic.png" />
 
-						<!-- Desktop image -->
-						<img
-							src="desktop/Main-Masks.png"
-							alt="many masks mural"
-						/> </picture
-				></a>
-				<a href="subpage-hygge.html">
-					<picture id="hygge">
-						<!-- Mobile image -->
-						<source media="(max-width: 899px)" srcset="mobile/hygge.png" />
+            <!-- Desktop image -->
+            <img
+              src="desktop/Main-Masks.png"
+              alt="many masks mural"
+            /> </picture
+        ></a>
+        <a href="subpage-hygge.html">
+          <picture id="hygge">
+            <!-- Mobile image -->
+            <source media="(max-width: 899px)" srcset="mobile/hygge.png" />
 
-						<!-- Desktop image -->
-						<img src="desktop/Main-Hygge.png" alt="hygge mural" /> </picture
-				></a>
-			</div>
-		</main>
-		<footer class="footer">
-			<div id="Information">
-				<p>
-					BGArt@gmail.com <br />
-					Aalborg, Nørresundby, 9400 <br />
-					+45 17112126 <br />
-					CVR-87654321
-				</p>
-			</div>
-			<div id="SoMe">
-				<a href="https://www.instagram.com"
-					><img src="img/ig.svg" alt="instagram icon"
-				/></a>
-				<a href="https://www.facebook.com/"
-					><img src="img/fb.svg" alt="facebook icon"
-				/></a>
-				<a href="https://www.tiktok.com/"
-					><img src="img/tiktok.svg" alt="tiktok icon"
-				/></a>
-				<a href="https://www.youtube.com"
-					><img src="img/yt.svg" alt="youtube icon"
-				/></a>
-			</div>
-		</footer>
-		<script src="script.js"></script>
-	</body>
+            <!-- Desktop image -->
+            <img src="desktop/Main-Hygge.png" alt="hygge mural" /> </picture
+        ></a>
+      </div>
+    </main>
+    <footer class="footer">
+      <div id="Information">
+        <p>
+          BGArt@gmail.com <br />
+          Aalborg, Nørresundby, 9400 <br />
+          +45 17112126 <br />
+          CVR-87654321
+        </p>
+      </div>
+      <div id="SoMe">
+        <a href="https://www.instagram.com"
+          ><img src="img/ig.svg" alt="instagram icon"
+        /></a>
+        <a href="https://www.facebook.com/"
+          ><img src="img/fb.svg" alt="facebook icon"
+        /></a>
+        <a href="https://www.tiktok.com/"
+          ><img src="img/tiktok.svg" alt="tiktok icon"
+        /></a>
+        <a href="https://www.youtube.com"
+          ><img src="img/yt.svg" alt="youtube icon"
+        /></a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
 </html>

@@ -3,14 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CarnivalIsCanceled-Mural</title>
+    <title>Hygge-Mural</title>
     <link rel="stylesheet" href="globalstyle.css" />
     <link rel="stylesheet" href="subpagestyle.css" />
   </head>
   <body style="--page-bg: url(&quot;img/BG-hygge.png&quot;)">
     <header class="header">
       <h1><img src="img/Logo.svg" alt="Gable Logo" /> Behind the Gable Arts</h1>
-      <button id="theme-toggle">🌙</button>
+      <div class="toggle-container">
+        <button id="theme-toggle">🌙</button>
+        <button id="language-toggle">DA</button>
+      </div>
     </header>
     <main>
       <div id="body-container">
@@ -26,29 +29,48 @@
                 class="map"
               />
             </a>
+
             <p>
-              <i>Address:Søndergade 37,9000 <br />Aalborg, Denmark.</i>
+              <i
+                data-en="Address: Søndergade 37, 9000 <br />Aalborg, Denmark."
+                data-da="Adresse: Søndergade 37, 9000 <br />Aalborg, Danmark."
+              >
+                Address: Søndergade 37, 9000 <br />Aalborg, Denmark.
+              </i>
             </p>
           </div>
 
-          <h3>Artist: <i>Axel Void (Alejandro Hugo Dorda Mevs)</i></h3>
-          <h3>Artistic method:</h3>
-          <p>
+          <h3>
+            <span data-en="Artist:" data-da="Kunstner:">Artist:</span>
+            <i>Axel Void (Alejandro Hugo Dorda Mevs)</i>
+          </h3>
+
+          <h3 data-en="Artistic method:" data-da="Kunstnerisk metode:">
+            Artistic method:
+          </h3>
+
+          <p
+            data-en="Large-scale figurative street-art mural. The work uses a realistic, painterly depiction. The precise paint medium has not been confirmed."
+            data-da="Stort figurativt street art-vægmaleri. Værket benytter en realistisk, malerisk fremstilling. Det præcise malemedie er ikke blevet bekræftet."
+          >
             Large-scale figurative street-art mural. The work uses a realistic,
             painterly depiction. The precise paint medium has not been
             confirmed.
           </p>
+
           <div id="story">
-            <h3>Meaning and story</h3>
-            <p>
+            <h3 data-en="Meaning and story" data-da="Betydning og historie">
+              Meaning and story
+            </h3>
+
+            <p
+              data-en="The mural depicts an enormous human head with its face wrapped in transparent plastic film.<br />Across the image appears the word <b>HYGGE</b>, a Danish concept commonly associated with coziness, comfort, warmth and a sense of belonging. <br /><br />At first glance, the title and the image seem to contradict each other. Hygge suggests comfort and safety, whereas the plastic covering creates an impression of isolation, restriction and discomfort. This contrast is central to the artwork's interpretation.<br /><br />The image can be understood as a reflection on the pressure to maintain happiness and a sense of belonging, even when a person may not feel comfortable or free to express themselves. <br />It also invites viewers to question whether the ideal of coziness can sometimes become restrictive.<br /><br /><br />The work belongs to Axel Void's Sehnsucht series, which explored feelings of longing and emotional disconnection."
+              data-da="Vægmaleriet forestiller et enormt menneskehoved, hvis ansigt er indpakket i gennemsigtig plastfolie. På billedet ses ordet <b>HYGGE</b>, et dansk begreb, der ofte forbindes med hygge, komfort, varme og en følelse af tilhørsforhold. <br /><br />Ved første øjekast synes titlen og billedet at modsige hinanden. Hygge forbindes med komfort og tryghed, mens plastindpakningen skaber et indtryk af isolation, begrænsning og ubehag. Denne kontrast er central for fortolkningen af kunstværket.<br /><br />Billedet kan forstås som en refleksion over presset for at opretholde lykke og en følelse af tilhørsforhold, selv når man måske ikke føler sig tryg eller fri til at udtrykke sig. <br />Det inviterer også beskueren til at overveje, om idealet om hygge nogle gange kan blive begrænsende.<br /><br /><br />Værket er en del af Axel Voids serie Sehnsucht, som udforskede følelser af længsel og følelsesmæssig afstand."
+            >
               The mural depicts an enormous human head with its face wrapped in
-              transparent plastic film. Across the image appears the word Hygge,
-              a Danish concept commonly associated with coziness, comfort,
-              warmth and a sense of belonging. <br />
-              <br />
-              Across the image appears the word <b>HYGGE</b>, a Danish concept
-              commonly associated with coziness, comfort, warmth and a sense of
-              belonging. <br />
+              transparent plastic film. Across the image appears the word
+              <b>HYGGE</b>, a Danish concept commonly associated with coziness,
+              comfort, warmth and a sense of belonging. <br />
               <br />
               At first glance, the title and the image seem to contradict each
               other. Hygge suggests comfort and safety, whereas the plastic
@@ -69,19 +91,39 @@
               feelings of longing and emotional disconnection.
             </p>
           </div>
+
           <p id="curator">
             <i
-              >Curator / organising project: WEAART Festival, Aalborg. The
-              individual curator is not identified in the sources I found.</i
+              data-en="Curator / organising project: WEAART Festival, Aalborg. The individual curator is not identified in the sources I found."
+              data-da="Kurator / organiserende projekt: WEAART Festival, Aalborg. Den individuelle kurator er ikke identificeret i de kilder, jeg har fundet."
             >
+              Curator / organising project: WEAART Festival, Aalborg. The
+              individual curator is not identified in the sources I found.
+            </i>
           </p>
         </section>
       </div>
 
       <div id="btn-container">
-        <a href="subpage-masks.html" class="btn-style">Previous</a>
-        <a href="index.html" class="btn-style">Home</a>
-        <a href="subpage-carnival.html" class="btn-style">Next</a>
+        <a
+          href="subpage-masks.html"
+          class="btn-style"
+          data-en="Previous"
+          data-da="Forrige"
+          >Previous</a
+        >
+
+        <a href="index.html" class="btn-style" data-en="Home" data-da="Hjem"
+          >Home</a
+        >
+
+        <a
+          href="subpage-carnival.html"
+          class="btn-style"
+          data-en="Next"
+          data-da="Næste"
+          >Next</a
+        >
       </div>
     </main>
 
