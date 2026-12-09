@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap");
+
+/*weight = 300-900*/
+.playfair-uniquifier {
+	font-family: "Playfair", serif;
+	font-optical-sizing: auto;
+	font-weight: 300;
+	font-style: normal;
+	font-variation-settings: "wdth" 100;
+}
+
+/*weight = 100-1000*/
+.dm-sans-uniquifier {
+	font-family: "DM Sans", sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 100;
+	font-style: normal;
+}
+
+:root {
+	--grey: #e8e8e8;
+	--blue: #2e4058;
+	--red: #791e1d;
+
+	/*---light-mode--*/
+	--header-text: #791e1d;
+	--stats-text: #2e4058;
+	--footer-bg: #2e4058;
+	--footer-text: #e8e8e8;
+	--content-bg: var(--grey);
+	--content-text: var(--blue);
+}
+
+/*-------------General info---------------*/
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	overflow-x: hidden;
+	min-height: 100%;
+	margin: 0;
+}
+
+/* body {
+
+} */
+
+/*--- Light mode (default)--- */
+body {
+	background-image: url("img/Main-BG.png");
+	background-size: cover;
+	background-repeat: repeat-y;
+	width: 100%;
+
+	transition: 0.3s;
+
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+/* Dark mode */
+body.dark-mode {
+	background-image: url("img/dark-BG.png");
+	background-image: var(--page-bg);
+	background-size: cover;
+	background-repeat: repeat-y;
+	width: 100%;
+
+	/*---dark mode of the other elements also--*/
+	--header-text: black;
+	--stats-text: black;
+	--footer-bg: black;
+	--footer-text: white;
+	--content-bg: black;
+	--content-text: white;
+}
+
+/* ---Button styling---- */
+#theme-toggle {
+	background: var(--red);
+	border: 1px solid;
+	border-radius: 10px;
+
+	height: 60px;
+	width: 60px;
+
+	font-size: 22px;
+	cursor: pointer;
+	padding: 0;
+	margin-right: 10px;
+
+	box-shadow: 3px 5px 5px black;
+}
+
+#theme-toggle:hover {
+	box-shadow: none;
+}
+#theme-toggle:active {
+	box-shadow: none;
+	box-shadow: inset 2px 4px 5px rgb(0, 0, 0);
+}
+/**---Footer--*/
+
+footer {
+	margin-top: auto;
+
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+
+	background-color: var(--footer-bg);
+	color: var(--footer-text);
+	padding: 0px 30px;
+}
