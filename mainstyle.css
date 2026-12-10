@@ -18,7 +18,7 @@
 }
 
 body {
-  background-image: url("img/Main-BG.png");
+  background-image: url("img/Main-BG.webp");
   background-size: cover;
   background-repeat: repeat-y;
   width: 100%;
@@ -30,7 +30,7 @@ body {
 
 /* Dark mode */
 body.dark-mode {
-  background-image: url("img/dark-BG.png");
+  background-image: url("img/dark-BG.webp");
   background-size: cover;
   background-repeat: repeat-y;
 
