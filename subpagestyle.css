@@ -153,6 +153,9 @@ header h1 {
     padding: 0;
     scale: 95%;
   }
+  #btn-container {
+    bottom: -100px;
+  }
 }
 @media (max-width: 900px) {
   #body-container {
