@@ -78,8 +78,7 @@ body.dark-mode {
 }
 
 /* ---Button styling---- */
-#theme-toggle,
-#language-toggle {
+.toggle {
   background: var(--red);
   color: var(--grey);
   border: 1px solid;
@@ -95,14 +94,14 @@ body.dark-mode {
 
   box-shadow: 3px 5px 5px black;
 }
-
-#theme-toggle:hover {
+.toggle:hover {
   box-shadow: none;
 }
-#theme-toggle:active {
+.toggle:active {
   box-shadow: none;
   box-shadow: inset 2px 4px 5px rgb(0, 0, 0);
 }
+
 /**---Footer--*/
 
 footer {
@@ -116,4 +115,10 @@ footer {
   background-color: var(--footer-bg);
   color: var(--footer-text);
   padding: 0px 30px;
+}
+
+@media (max-width: 1000px) {
+  .toggle {
+    scale: 70%;
+  }
 }
