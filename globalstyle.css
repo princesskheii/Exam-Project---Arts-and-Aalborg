@@ -78,6 +78,10 @@ body.dark-mode {
 }
 
 /* ---Button styling---- */
+.toggle-container {
+  padding: 10px;
+}
+
 .toggle {
   background: var(--red);
   color: var(--grey);
