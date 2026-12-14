@@ -32,8 +32,12 @@ function updateLanguage() {
   document.querySelectorAll("[data-en").forEach((element) => {
     element.innerHTML = element.getAttribute(`data-${currentLanguage}`);
   });
-
-  languageToggle.textContent = currentLanguage === "en" ? "DA" : "EN";
+  // ----------statement in order to change my language---------- //
+  if (currentLanguage === "en") {
+    languageToggle.textContent = "DA";
+  } else {
+    languageToggle.textContent = "EN";
+  }
   //--to update the doc language
   document.documentElement.lang = currentLanguage;
 }
@@ -42,8 +46,11 @@ updateLanguage(); //apply the language when the page loads
 
 //the switch happens here
 languageToggle.addEventListener("click", () => {
-  currentLanguage = currentLanguage === "en" ? "da" : "en";
-
+  if (currentLanguage === "en") {
+    currentLanguage = "da";
+  } else {
+    currentLanguage = "en";
+  }
   localStorage.setItem("language", currentLanguage);
 
   updateLanguage();
